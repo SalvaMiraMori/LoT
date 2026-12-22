@@ -16,7 +16,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | <img src="docs/img/calendar-month.png" width="160" alt="Monthly calendar"> | <img src="docs/img/competition-bracket.png" width="160" alt="Competition bracket"> | <img src="docs/img/competition-teams.png" width="160" alt="Team stats of a competition"> | <img src="docs/img/team.png" width="160" alt="Team page with roster"> | <img src="docs/img/following.png" width="160" alt="Followed competitions, teams and matches"> | <img src="docs/img/alerts.png" width="160" alt="Choice of notifications"> |
 
-**Website:** [lot-esports.web.app](https://lot-esports.web.app) · **Download:** coming soon to Google Play.
+**Website:** [lot.saldor.cat](https://lot.saldor.cat) · **Download:** coming soon to Google Play.
 
 > This repository presents the project. The source code is private (all rights reserved, see [`LICENSE`](LICENSE)).
 
